@@ -20,6 +20,6 @@ require (
 	github.com/spf13/cobra v0.0.1
 	github.com/spf13/viper v1.4.0
 	github.com/stretchr/testify v1.3.0
-	gopkg.in/yaml.v2 v2.2.2
+	gopkg.in/yaml.v2 v2.2.8
 	k8s.io/client-go v10.0.0+incompatible
 )
